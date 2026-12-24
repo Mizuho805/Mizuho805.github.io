@@ -125,12 +125,17 @@
   }
 
   /* ── choices ──────────────────────────────────── */
-  .choices{ margin-top:40px; }
+  .choices{ margin-top:48px; }
   .choices-label{
-    font-size:12px; letter-spacing:.24em; color:var(--ink-soft); margin:0 0 16px;
-    display:flex; align-items:center; gap:14px;
+    font-family:var(--serif); font-size:clamp(20px,5vw,23px); font-weight:600;
+    letter-spacing:.08em; line-height:1.6; color:var(--peach); margin:0 0 22px;
+    text-shadow:0 0 18px rgba(246,215,193,.28);
+    display:flex; align-items:center; gap:16px;
   }
-  .choices-label::after{ content:""; flex:1; height:1px; background:var(--line); }
+  .choices-label::after{
+    content:""; flex:1; height:1px;
+    background:linear-gradient(90deg, rgba(246,215,193,.55), var(--line));
+  }
 
   .ticket{
     display:flex; align-items:stretch; width:100%; text-align:left;
