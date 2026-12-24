@@ -300,6 +300,11 @@
     font-size:12px; letter-spacing:.1em; color:rgba(185,196,205,.66);
     display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
   }
+  footer .footer-endings{
+    font-family:var(--serif); font-size:16px; font-weight:600;
+    letter-spacing:.06em; line-height:1.6; color:var(--peach);
+    text-shadow:0 0 18px rgba(246,215,193,.28);
+  }
 
   .scene-image{
     margin:0 0 30px; border-radius:12px; overflow:hidden;
