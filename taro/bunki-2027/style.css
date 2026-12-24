@@ -306,6 +306,16 @@
     margin-top:30px; border:1px solid rgba(246,215,193,.34); border-radius:12px;
     background:linear-gradient(180deg, rgba(38,55,72,.55), rgba(16,29,49,.55));
     padding:22px 24px 20px;
+    display:flex; align-items:center; gap:22px;
+  }
+  .theme-text{ flex:1 1 auto; min-width:0; }
+  .theme-img{
+    flex:0 0 auto; width:104px; height:auto; border-radius:8px;
+    border:1px solid rgba(246,215,193,.34);
+  }
+  @media (max-width:480px){
+    .theme-card{ gap:14px; padding:18px 16px 16px; }
+    .theme-img{ width:76px; }
   }
   .theme-label{
     margin:0 0 6px; font-size:12px; letter-spacing:.22em; color:var(--peach);
