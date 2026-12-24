@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>実績紹介｜分岐小説「分岐する2027年」— 仕組み解説</title>
+<meta name="description" content="選ぶ短編小説「分岐する2027年」の制作実績と仕組み解説。3択から6結末への分岐設計、タロットカード連携、noteへの導線設計。">
+<style>
+:root{--navy:#042651;--gold:#CEA560;--pale:#E4C091;--cream:#F8F3E7;--ink:#2b2b2b}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;background:var(--cream);color:var(--ink);line-height:1.9}
+main{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+.eyebrow{color:var(--gold);letter-spacing:.24em;font-size:13px;margin:0 0 8px}
+h1{font-size:clamp(26px,5vw,36px);margin:0 0 16px;color:var(--navy)}
+.lead{font-size:17px;margin:0 0 40px}
+h2{font-size:21px;color:var(--navy);border-bottom:1px solid var(--pale);padding-bottom:8px;margin:44px 0 16px}
+h3{font-size:16px;color:var(--navy);margin:28px 0 8px}
+ul{padding-left:1.4em}
+.diagram{background:#fff;border:1px solid var(--pale);border-radius:12px;padding:24px;margin:20px 0;font-size:15px}
+.diagram p{margin:6px 0}
+.cta{display:inline-block;margin-top:16px;padding:12px 28px;background:var(--navy);color:var(--cream);text-decoration:none;border-radius:999px}
+.note{font-size:14px;color:#666}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--pale);font-size:14px;color:#666}
+a{color:var(--navy)}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Achievements — Works</p>
+<h1>分岐小説「分岐する2027年」</h1>
+<p class="lead">読者が道を選んで進む、参加型の短編小説コンテンツです。タロットアカウント「ミラ｜毎日のタロット」の年末企画として制作し、Instagram・Threads・noteからの入口と連動させています。このページでは、仕事を検討する方向けに、設計の仕組みを解説します。</p>
+<p><a class="cta" href="https://mizuho805.com/taro/bunki-2027/">作品を読む →</a></p>
+
+<h2>課題</h2>
+<p>占いコンテンツは「読んで終わり」になりやすく、読者が自分のこととして受け取るきっかけが弱くなります。また、年間リーディングのような有料記事へつなげるにも、いきなり販売ページへ誘導すると温度差が出ます。読者が自分で選ぶ体験を入口に置き、楽しんだ先に自然と次の読み物がある形が必要でした。</p>
+
+<h2>施策 — 仕組み</h2>
+
+<h3>1. 分岐設計：3択 → 2択 → 6結末</h3>
+<p>物語は大晦日の駅から始まります。最初の選択は「列車」「小舟」「小径」の3択で、これはタロットの3択投稿と同じ「直感で選ぶ」体験に合わせています。各ルートでもう一度2択の選択があり、結末は全部で6つ。どの結末も「正解／不正解」ではなく、2027年への向き合い方の違いとして書いています。</p>
+<div class="diagram">
+<p>入口（大晦日の駅）</p>
+<p>├ 列車に乗る → 途中で降りる／乗り続ける</p>
+<p>├ 小舟に乗る → 速い流れ／静かな流れ</p>
+<p>└ 小径を歩く → 振り返る／先へ進む</p>
+<p>→ 結末6つ（それぞれにタロットカード2枚の読み）</p>
+</div>
+<p>技術的には、場面をノードとして定義し、選択肢で次のノードへ遷移する軽量な構成です。サーバー不要の静的ページ（GitHub Pages）で動くため、維持費ゼロで、季節ごとに本文を差し替えて再利用できます。実際、2027年は春分・夏至・秋分・冬至の年4回、季節版を出す計画です。</p>
+
+<h3>2. カード連携：結末ごとにタロットカード2枚</h3>
+<p>各結末には、オリジナルデッキのタロットカード2枚と、その読みが付きます。物語で選んだ道とカードの読みが重なることで、「自分の選択への答え」として受け取れる設計です。全体の基調カード（XVII 星）は全結末共通で、年間リーディングの全体像記事と世界観をそろえています。</p>
+
+<h3>3. note導線：楽しんだ先に、次の読み物</h3>
+<p>結末ページからは、年間リーディングの全部盛りマガジンと全体像記事へリンクしています。販売を前面に出さず、「もっと読みたい人だけが進む」順序にすることで、物語の余韻を壊さずに導線を作っています。入口側は、Instagram・Threadsの投稿とnoteの特集記事からこのページへ集める形です。</p>
+
+<h3>4. 制作の仕組み：型化して回す</h3>
+<ul>
+<li>本文はノード単位で管理し、場面・選択肢・カード・リンクを分離。文章だけを差し替えれば季節版が作れます。</li>
+<li>カード画像はオリジナルデッキの資産を再利用し、ページ用に軽量化して埋め込み。表示速度と世界観を両立させています。</li>
+<li>読者向けページには仕組みの説明を一切入れず、没入を優先。仕組みの解説はこの実績ページに分離しています。</li>
+</ul>
+
+<h2>結果</h2>
+<p>年末企画として公開し、SNS投稿・note特集記事と連動させて運用中です。同じ型で季節版を年4回展開できるため、一度作って終わりではなく、年間を通して回せるコンテンツ資産になっています。</p>
+<p class="note">※ 反応の数字は盛らず、継続できている事実そのものを実績として出しています。</p>
+
+<footer>
+<p><a href="https://mizuho805.com/achievements.html">実績紹介へ戻る</a>　｜　ご相談：support@mizuho805.com</p>
+</footer>
+</main>
+</body>
+</html>
