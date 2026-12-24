@@ -17,7 +17,6 @@
   <div class="controls">
     <div class="where"><span class="dot" aria-hidden="true"></span><span id="whereLabel">年の瀬の駅 — 大晦日の夕方</span></div>
     <div class="btns">
-      <button type="button" class="ghost-btn" id="mechBtn" aria-expanded="false" aria-controls="mechanism">仕組みを見る</button>
       <button type="button" class="ghost-btn" id="restartBtn">はじめから</button>
     </div>
   </div>
@@ -33,116 +32,6 @@
 
   <main id="stage" aria-live="polite"></main>
 
-  <section class="mechanism" id="mechanism" hidden aria-label="この物語の仕組み">
-    <h2>仕組みを見る</h2>
-    <p class="m-lead">
-      この物語は、<strong>仕組み（型）</strong>と<strong>物語（種）</strong>の二層でできています。
-      型は「場面のノード」「選択肢による分岐」「結末＋カード」の骨格だけ。
-      列車も川も小径も、あとから差し替えられる種のほうです。
-    </p>
-
-    <h3>分岐図 — 全ノード</h3>
-    <div class="tree">
-      <div class="node tree-root">
-        <span class="n-id">S</span><span class="n-name">導入「2027年への三つの道」</span>
-        <span class="n-note">年の瀬の駅。2027年への道は三つ</span>
-      </div>
-      <div class="branches">
-        <div class="branch">
-          <div class="node route">
-            <span class="n-id">A</span><span class="n-name">一年を走る列車</span>
-            <span class="n-note">窓の外を季節が流れる。途中の駅で少しだけ止まる</span>
-          </div>
-          <p class="fork-note">分かれ道 ② — ホームに降りるか、降りずに見続けるか</p>
-          <div class="node ending">
-            <span class="n-id">A-1</span><span class="n-name">手放して進む旅人</span>
-            <span class="n-note">牡羊座 運命の輪（逆）＋ 天秤座 世界（逆）</span>
-          </div>
-          <div class="node ending">
-            <span class="n-id">A-2</span><span class="n-name">見届けて帰る旅人</span>
-            <span class="n-note">獅子座 戦車（正）＋ 蠍座 塔（正）</span>
-          </div>
-        </div>
-        <div class="branch">
-          <div class="node route">
-            <span class="n-id">B</span><span class="n-name">季節を運ぶ川</span>
-            <span class="n-note">川面に季節が映る。やがて川が二つに分かれる</span>
-          </div>
-          <p class="fork-note">分かれ道 ③ — 水の音が大きい方へ進むか、静かな方へ進むか</p>
-          <div class="node ending">
-            <span class="n-id">B-1</span><span class="n-name">枝分かれを選ぶ旅人</span>
-            <span class="n-note">蟹座 恋人たち（正）＋ 射手座 正義（正）</span>
-          </div>
-          <div class="node ending">
-            <span class="n-id">B-2</span><span class="n-name">抱えたまま歩く旅人</span>
-            <span class="n-note">魚座 悪魔（正）＋ 双子座 吊るされた男（正）</span>
-          </div>
-        </div>
-        <div class="branch">
-          <div class="node route">
-            <span class="n-id">C</span><span class="n-name">月をめぐる小径</span>
-            <span class="n-note">12の月をめぐる道。6つ目の石で足を止める</span>
-          </div>
-          <p class="fork-note">分かれ道 ④ — 来た道を振り返るか、そのまま先へ進むか</p>
-          <div class="node ending">
-            <span class="n-id">C-1</span><span class="n-name">読み直す旅人</span>
-            <span class="n-note">山羊座 審判（逆）＋ 水瓶座 月（逆）</span>
-          </div>
-          <div class="node ending">
-            <span class="n-id">C-2</span><span class="n-name">余白を信じる旅人</span>
-            <span class="n-note">牡牛座 教皇（正）＋ 乙女座 吊るされた男（正）</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <h3>分かれ道の一覧</h3>
-    <ul class="fork-list">
-      <li>
-        <span class="f-id">分かれ道 ①</span>
-        <span class="f-body">
-          <span class="f-q">S「2027年への三つの道」— どの道へ進むか（三択）</span>
-          <span class="f-to">→ A 一年を走る列車 ／ B 季節を運ぶ川 ／ C 月をめぐる小径</span>
-        </span>
-      </li>
-      <li>
-        <span class="f-id">分かれ道 ②</span>
-        <span class="f-body">
-          <span class="f-q">A「一年を走る列車」— ホームに降りるか、降りずに見続けるか（二択）</span>
-          <span class="f-to">→ A-1 手放して進む旅人 ／ A-2 見届けて帰る旅人</span>
-        </span>
-      </li>
-      <li>
-        <span class="f-id">分かれ道 ③</span>
-        <span class="f-body">
-          <span class="f-q">B「季節を運ぶ川」— 水の音が大きい方へ進むか、静かな方へ進むか（二択）</span>
-          <span class="f-to">→ B-1 枝分かれを選ぶ旅人 ／ B-2 抱えたまま歩く旅人</span>
-        </span>
-      </li>
-      <li>
-        <span class="f-id">分かれ道 ④</span>
-        <span class="f-body">
-          <span class="f-q">C「月をめぐる小径」— 来た道を振り返るか、そのまま先へ進むか（二択）</span>
-          <span class="f-to">→ C-1 読み直す旅人 ／ C-2 余白を信じる旅人</span>
-        </span>
-      </li>
-    </ul>
-
-    <h3>数えてみると</h3>
-    <p class="m-lead" style="margin-bottom:0">
-      ノードは全部で10（導入1＋ルート3＋結末6）。分かれ道は4か所。
-      読者が一度に読むのは3場面だけなのに、結末は6通りあります。
-      「選ぶ → 結果が出る → カードが示される」という手触りは、この骨格から生まれています。各結末の2枚のカードは、2027年の年間リーディングの12星座のカードです。
-    </p>
-
-    <h3>この物語について</h3>
-    <p class="m-lead" style="margin-bottom:0">
-      「分岐する2027年」は、タロット占い「ミラ｜毎日のタロット」の分岐型物語です。
-      結末の2枚のカードは、2027年の年間リーディングの12星座のカードです。
-      各星座の1年分の読みは、noteの年間リーディング記事で読めます。
-      基調カードの星（XVII）は、2027年の全体像の記事で読めます。
-    </p>
-</section>
 
   <footer>
     <span>分岐する夜 — 選ぶ短編小説</span>
@@ -524,15 +413,6 @@
 
   document.getElementById("restartBtn").addEventListener("click", restart);
 
-  var mechBtn = document.getElementById("mechBtn");
-  var mechanism = document.getElementById("mechanism");
-  mechBtn.addEventListener("click", function(){
-    var open = mechanism.hidden;
-    mechanism.hidden = !open;
-    mechBtn.setAttribute("aria-expanded", String(open));
-    mechBtn.textContent = open ? "仕組みを閉じる" : "仕組みを見る";
-    if (open) mechanism.scrollIntoView({ behavior: "smooth", block: "start" });
-  });
 
   render("start", false);
 })();
