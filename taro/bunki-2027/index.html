@@ -117,9 +117,9 @@
       magazineUrl: "https://note.com/tarot_desk/m/m0ff6b841eb95"
     },
     train_stay: {
-      where: "結末 — 見届けて帰る旅人",
+      where: "結末 — 見届ける旅人",
       kicker: "結末 A-2",
-      title: "見届けて帰る旅人",
+      title: "見届ける旅人",
       body: [
         "あなたは降りなかった。ドアが閉まる音が、静かに響く。",
         "車窓の1年には、まだ続きがある気がした。途中で目を離したくなかった。",
@@ -130,7 +130,7 @@
       ],
       cards: [
         { sign:"獅子座", card:"VII 戦車（正位置）", reading:"意志で突き進む。迷わず、自分の手でハンドルを握る。", url:"https://note.com/tarot_desk/n/nbe5f22c35c7b" },
-        { sign:"蠍座", card:"XVI 塔（正位置）", reading:"壊して建て直す。古いものを壊す勇気が、新しい土台になる。", url:"https://note.com/tarot_desk/n/nacdbf8c692ae" }
+        { sign:"蠍座", card:"XVI 塔（正位置）", reading:"古いものが崩れて、新しい土台が見えてくる。見届けたからこそ、壊れるものと残るものが分かる。", url:"https://note.com/tarot_desk/n/nacdbf8c692ae" }
       ],
       magazineUrl: "https://note.com/tarot_desk/m/m0ff6b841eb95"
     },
@@ -153,8 +153,8 @@
       ],
       choicesLabel: "あなたは、どうしますか",
       choices: [
-        { label:"水の音が大きい方へ進む", sub:"川は勢いを増す。分かれ道で選ぶことが、あなたの進み方だ。", to:"river_fast", trail:"水の音が大きい方へ進んだ" },
-        { label:"水の音が静かな方へ進む", sub:"川はゆったりと流れる。抱えたまま、ゆっくり進む。", to:"river_slow", trail:"水の音が静かな方へ進んだ" }
+        { label:"水の音が大きい方へ進む", sub:"しぶきの音が、すぐそばで聞こえる。", to:"river_fast", trail:"水の音が大きい方へ進んだ" },
+        { label:"水の音が静かな方へ進む", sub:"水の音が小さく、自分の息が聞こえる。", to:"river_slow", trail:"水の音が静かな方へ進んだ" }
       ]
     },
     river_fast: {
@@ -176,9 +176,9 @@
       magazineUrl: "https://note.com/tarot_desk/m/m0ff6b841eb95"
     },
     river_slow: {
-      where: "結末 — 抱えたまま歩く旅人",
+      where: "結末 — 抱えたまま進む旅人",
       kicker: "結末 B-2",
-      title: "抱えたまま歩く旅人",
+      title: "抱えたまま進む旅人",
       body: [
         "胸に抱えた荷物で、腕が少ししびれている。",
         "水に落としたくなくて、舟を静かな方へ向けた。",
@@ -188,7 +188,7 @@
         "岸はまだ遠い。それでいい。"
       ],
       cards: [
-        { sign:"魚座", card:"XV 悪魔（正位置）", reading:"執着と欲望。手放せないものがある。それは、まだ必要なものだ。", url:"https://note.com/tarot_desk/n/n1ac98f32c860" },
+        { sign:"魚座", card:"XV 悪魔（正位置）", reading:"手放せないものがある。それは、まだ必要なものだ。無理に下ろさなくていい。", url:"https://note.com/tarot_desk/n/n1ac98f32c860" },
         { sign:"双子座", card:"XII 吊るされた男（正位置）", reading:"立ち止まって、見方を変える。急がず、違う角度から見る。", url:"https://note.com/tarot_desk/n/n335cb0c4d523" }
       ],
       magazineUrl: "https://note.com/tarot_desk/m/m0ff6b841eb95"
@@ -206,13 +206,13 @@
         "かすかな灯りだけれど、足元を照らすには十分だ。",
         "6つ目の石まで来たとき、あなたは足を止める。",
         "半分来たところだ。来た道を振り返るか、そのまま先へ進むか。",
-        "振り返れば、思い出したくない灯りがあるかもしれない。",
-        "進めば、それを見ないまま行くことになる。"
+        "振り返れば、来た道の灯りが、もう一度見える。",
+        "進めば、まだ知らない灯りが、先で待っている。"
       ],
       choicesLabel: "あなたは、どうしますか",
       choices: [
-        { label:"立ち止まって、来た道を振り返る", sub:"過去を読み直すと、見えていなかったものが見えてくる。", to:"path_look", trail:"来た道を振り返った" },
-        { label:"立ち止まらず、そのまま先へ進む", sub:"余白を信じることが、あなたの進み方だ。", to:"path_go", trail:"そのまま先へ進んだ" }
+        { label:"立ち止まって、来た道を振り返る", sub:"来た道の灯りが、もう一度見える。", to:"path_look", trail:"来た道を振り返った" },
+        { label:"立ち止まらず、そのまま先へ進む", sub:"まだ知らない灯りが、先で待っている。", to:"path_go", trail:"そのまま先へ進んだ" }
       ]
     },
     path_look: {
@@ -359,6 +359,7 @@
 
       var cardsBox = el("div", "cards");
       cardsBox.appendChild(el("p", "cards-label", "あなたの2027年のカード"));
+      cardsBox.appendChild(el("p", "cards-bridge", "この2枚のカードは、2027年の年間リーディングの12星座のカードです。あなたの旅のしかたに合った2つの星座が出ています。各星座の記事では、その星座の1年分の読みが読めます。"));
       node.cards.forEach(function(card){
         var a = el("a", "card-link");
         a.href = card.url;

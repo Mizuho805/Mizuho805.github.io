@@ -267,6 +267,9 @@
   .cards-label{
     margin:0 0 16px; font-size:12px; letter-spacing:.22em; color:var(--peach);
   }
+  .cards-bridge{
+    margin:0 0 16px; color:var(--ink-soft); line-height:1.9; font-size:15px;
+  }
   .card-link{
     display:block; text-decoration:none; color:var(--ink);
     border:1px solid var(--line); border-radius:10px; background:var(--card);
