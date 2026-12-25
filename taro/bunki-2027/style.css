@@ -12,7 +12,7 @@
     --ink-soft:#4a5d6e;
     --line:rgba(38,55,72,.18);
     --card:#FAF6EF;
-    --serif:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+    --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
     --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   }
   html{ scroll-behavior:smooth; }
@@ -112,7 +112,7 @@
   .scene-title:focus{ outline:none; }
   .prose{ max-width:36em; }
   .prose p{
-    font-family:var(--serif); font-size:17.5px; line-height:2.15; letter-spacing:.045em;
+    font-family:var(--serif); font-size:17.5px; font-weight:700; line-height:2.15; letter-spacing:.045em;
     margin:0 0 1.15em; color:var(--ink);
   }
   .prose p.said{ color:var(--peach); }
@@ -190,7 +190,7 @@
     letter-spacing:.1em; margin:0 0 16px; line-height:1.45;
   }
   .diagnosis .d-desc p{
-    font-family:var(--serif); font-size:16px; line-height:2.05; letter-spacing:.04em;
+    font-family:var(--serif); font-size:16px; font-weight:700; line-height:2.05; letter-spacing:.04em;
     color:var(--ink); margin:0 0 .9em;
   }
   .diagnosis .d-desc p:last-child{ margin-bottom:0; }
