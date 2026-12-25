@@ -110,10 +110,11 @@
     letter-spacing:.08em; line-height:1.4; margin:0 0 30px; color:var(--ink);
   }
   .scene-title:focus{ outline:none; }
-  .prose{ max-width:36em; }
+  .prose{ max-width:none; }
   .prose p{
-    font-family:var(--serif); font-size:17.5px; font-weight:700; line-height:2.15; letter-spacing:.045em;
+    font-family:var(--serif); font-size:17.5px; font-weight:700; line-height:2.15; letter-spacing:.03em;
     margin:0 0 1.15em; color:var(--ink);
+    line-break:strict; word-break:normal; overflow-wrap:break-word; text-wrap:pretty;
   }
   .prose p.said{ color:var(--peach); }
   @media (min-width:640px){ .prose p{ font-size:18.5px; } }
@@ -190,8 +191,9 @@
     letter-spacing:.1em; margin:0 0 16px; line-height:1.45;
   }
   .diagnosis .d-desc p{
-    font-family:var(--serif); font-size:16px; font-weight:700; line-height:2.05; letter-spacing:.04em;
+    font-family:var(--serif); font-size:16px; font-weight:700; line-height:2.05; letter-spacing:.03em;
     color:var(--ink); margin:0 0 .9em;
+    line-break:strict; word-break:normal; overflow-wrap:break-word; text-wrap:pretty;
   }
   .diagnosis .d-desc p:last-child{ margin-bottom:0; }
 
